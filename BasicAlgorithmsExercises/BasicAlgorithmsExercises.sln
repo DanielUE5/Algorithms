@@ -1,0 +1,57 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-RecursiveArraySum", "01-RecursiveArraySum\01-RecursiveArraySum.csproj", "{09BCACC9-08D1-561A-B769-2C90BB449C6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02-RecursiveFactorial", "02-RecursiveFactorial\02-RecursiveFactorial.csproj", "{41087EE5-D7AD-5EB4-B70A-AA9E29E6E944}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03-SumOfCoins", "03-SumOfCoins\03-SumOfCoins.csproj", "{1227777D-0EE7-5587-8EEC-2E522B871B08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04-SetCover", "04-SetCover\04-SetCover.csproj", "{7E73D0BA-7A3E-5B9F-BF17-7C2ACFBC6ABF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05-MergeSort", "05-MergeSort\05-MergeSort.csproj", "{2ACFB381-FF44-5A22-B4A2-9F3F661CC69A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06-QuickSort", "06-QuickSort\06-QuickSort.csproj", "{F894A35C-6C93-5D72-94E2-7ECC4827064E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07-BinarySearch", "07-BinarySearch\07-BinarySearch.csproj", "{7157CBCD-FA67-5362-A5F9-EBA2FB8F40F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09BCACC9-08D1-561A-B769-2C90BB449C6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09BCACC9-08D1-561A-B769-2C90BB449C6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09BCACC9-08D1-561A-B769-2C90BB449C6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09BCACC9-08D1-561A-B769-2C90BB449C6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41087EE5-D7AD-5EB4-B70A-AA9E29E6E944}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41087EE5-D7AD-5EB4-B70A-AA9E29E6E944}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41087EE5-D7AD-5EB4-B70A-AA9E29E6E944}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41087EE5-D7AD-5EB4-B70A-AA9E29E6E944}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1227777D-0EE7-5587-8EEC-2E522B871B08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1227777D-0EE7-5587-8EEC-2E522B871B08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1227777D-0EE7-5587-8EEC-2E522B871B08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1227777D-0EE7-5587-8EEC-2E522B871B08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E73D0BA-7A3E-5B9F-BF17-7C2ACFBC6ABF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E73D0BA-7A3E-5B9F-BF17-7C2ACFBC6ABF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E73D0BA-7A3E-5B9F-BF17-7C2ACFBC6ABF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E73D0BA-7A3E-5B9F-BF17-7C2ACFBC6ABF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ACFB381-FF44-5A22-B4A2-9F3F661CC69A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ACFB381-FF44-5A22-B4A2-9F3F661CC69A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ACFB381-FF44-5A22-B4A2-9F3F661CC69A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ACFB381-FF44-5A22-B4A2-9F3F661CC69A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F894A35C-6C93-5D72-94E2-7ECC4827064E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F894A35C-6C93-5D72-94E2-7ECC4827064E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F894A35C-6C93-5D72-94E2-7ECC4827064E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F894A35C-6C93-5D72-94E2-7ECC4827064E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7157CBCD-FA67-5362-A5F9-EBA2FB8F40F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7157CBCD-FA67-5362-A5F9-EBA2FB8F40F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7157CBCD-FA67-5362-A5F9-EBA2FB8F40F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7157CBCD-FA67-5362-A5F9-EBA2FB8F40F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
